@@ -11,8 +11,8 @@ Bu proje, kullanıcıların blog içerikleri oluşturup paylaşmasına olanak sa
 
 ## Teknolojiler
 
-- **Backend:** Spring Boot, Spring Security Spring, Data JPA, H2 Database, Lombok
-- **Frontend:** React, Axios, React Router, Quill
+- **Backend:** JDK 25, Spring Boot, Spring Security Spring, Data JPA, H2 Database, Lombok
+- **Frontend:** NodeJS React, Axios, React Router, Quill
 
 - **Araçlar:** Maven, NPM
 
